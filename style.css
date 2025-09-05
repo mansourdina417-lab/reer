@@ -1,0 +1,33 @@
+body {
+    background-color: purple;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    justify-items: center;
+    background: rebeccapurple;
+    display: flex; 
+    box-shadow: inset;
+}
+#l {
+    width: ;
+}
+.countainer input {
+    background: white;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-shadow: 2px;
+    border: solid;
+    border-radius: 10px;
+}
+.countainer input[type="sumbit"] {
+    background: salmon;
+}
+#oka {
+    text-align: justify;
+    align-items: unset;
+    color: rgb(240, 165, 121);
+    display: flex;
+    
+}
